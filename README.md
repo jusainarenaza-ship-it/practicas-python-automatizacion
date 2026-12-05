@@ -6,7 +6,9 @@ Este repositorio es mi cuaderno de prácticas mientras aprendo fundamentos de **
 
 ## 📂 Archivos subidos
 
-* **`simulacion_plc_bits.py`**: Un ejercicio sencillo para practicar operadores a nivel de bits (`&`, `|`, `~`, `<<`) simulando cómo se leen entradas (`IB0`) y se activan salidas (`QB0`) de un PLC sin afectar al resto de bits.
+* **`simulacion_plc_bits.py`**: Práctica de operadores a nivel de bits (`&`, `|`, `~`, `<<`) simulando entradas (`IB0`) y salidas (`QB0`) de un PLC.
+* **`calendario_bisiesto.py`**: Uso de condicionales (`if-elif-else`) y operador módulo (`%`) para evaluar años según el calendario gregoriano.
+* **`hipotesis_collatz.py`**: Uso de bucles `while` y contadores para calcular los pasos de la secuencia de Collatz.
 
 ---
 *Repositorio en constante actualización conforme avanzo en el curso.* 🚀
