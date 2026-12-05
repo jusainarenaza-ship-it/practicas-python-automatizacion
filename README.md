@@ -1,6 +1,6 @@
-# 🐍 Prácticas de Python - Automatización y Robótica
+# Prácticas de Python - Automatización y Robótica
 
-Hola 👋 Soy estudiante de **FP en Automatización y Robótica Industrial**.
+Hola, Soy estudiante de **FP en Automatización y Robótica Industrial**.
 
 Este repositorio es mi cuaderno de prácticas mientras aprendo fundamentos de **Python** (siguiendo el curso de Cisco / PCEP) y aplico la lógica de programación a pequeños ejemplos de automatización.
 
